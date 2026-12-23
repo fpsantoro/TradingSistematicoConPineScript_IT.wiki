@@ -1,6 +1,6 @@
 # Trading sistematico con Pine Script
 
-**Repository ufficiale dei codici del libro**
+**Repository ufficiale dei codici del libro** **Trading sistematico con Pine Script**
 *Come ottimizzare l’analisi discrezionale con il quant-trading*
 
 Questo repository contiene tutti i codici in Pine Script del libro, pronti per essere copiati e incollati nell’editor di TradingView.
