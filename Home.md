@@ -1,7 +1,6 @@
 # Trading sistematico con Pine Script
 
-**Repository ufficiale dei codici del libro** **Trading sistematico con Pine Script**
-*Come ottimizzare l’analisi discrezionale con il quant-trading*
+Repository ufficiale dei codici del libro *Trading sistematico con Pine Script*.
 
 Questo repository contiene tutti i codici in Pine Script del libro, pronti per essere copiati e incollati nell’editor di TradingView.
 Non sostituisce il libro, ma lo integra.
@@ -17,7 +16,7 @@ Il metodo si basa su tre famiglie di strategie:
 - Inversione di tendenza
 - Breakout di volatilità
 
-Tutte accompagnate da backtesting standardizzato e da un’analisi trasparente dei limiti.
+Tutte accompagnate da *backtesting* standardizzato e da un’analisi trasparente dei limiti.
 
 ---
 
@@ -61,4 +60,4 @@ Pine Script® e TradingView® sono marchi registrati di TradingView, Inc. Questo
 
 **Autore**
 Filipe Padova Santoro
-Ingegnere meccanico (Politecnico di Torino). Opera sui mercati dal 2011 e sviluppa sistemi di quant-trading in Pine Script dal 2024.
+Ingegnere meccanico (Politecnico di Torino). Opera sui mercati dal 2011 e sviluppa sistemi di *quant-trading* in Pine Script dal 2024.
